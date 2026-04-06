@@ -1,0 +1,12 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Cache files
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
